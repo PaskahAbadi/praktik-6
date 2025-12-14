@@ -1,0 +1,239 @@
+/* File: src/App.css */ /* [cite: 528] */
+.App {
+  max-width: 1200px; /* [cite: 531] */
+  margin: 0 auto; /* [cite: 533] */
+  padding: 20px; /* [cite: 536] */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* [cite: 537] */
+}
+
+/* Lifecycle Demo Styles */ /* [cite: 541, 542] */
+.lifecycle-demo {
+  background: #f8f9fa; /* [cite: 546] */
+  padding: 20px; /* [cite: 548] */
+  border-radius: 10px; /* [cite: 550] */
+  margin-bottom: 30px; /* [cite: 552] */
+  border-left: 4px solid #007bff; /* [cite: 554] */
+}
+
+.counter-section, /* [cite: 557] */
+.visibility-section { /* [cite: 558] */
+  margin: 20px 0; /* [cite: 560] */
+  padding: 15px; /* [cite: 562] */
+  background: white; /* [cite: 564] */
+  border-radius: 8px; /* [cite: 565] */
+  border: 1px solid #dee2e6; /* [cite: 567] */
+}
+
+.message-box { /* [cite: 570] */
+  background: #e7f3ff; /* [cite: 572] */
+  padding: 15px; /* [cite: 574] */
+  border-radius: 5px; /* [cite: 576] */
+  margin-top: 10px; /* [cite: 578] */
+  border-left: 4px solid #007bff; /* [cite: 580] */
+}
+
+.explanation { /* [cite: 583] */
+  background: #fff3cd; /* [cite: 585] */
+  padding: 15px; /* [cite: 587] */
+  border-radius: 5px; /* [cite: 589] */
+  border: 1px solid #ffeaa7; /* [cite: 591] */
+}
+
+/* Data Fetching Demo Styles */ /* [cite: 594] */
+.data-fetching-demo {
+  background: #f8f9fa; /* [cite: 597] */
+  padding: 20px; /* [cite: 598] */
+  border-radius: 10px; /* [cite: 600] */
+  margin-bottom: 30px; /* [cite: 602] */
+  border-left: 4px solid #28a745; /* [cite: 604] */
+}
+
+.loading { /* [cite: 607] */
+  display: flex; /* [cite: 609] */
+  align-items: center; /* [cite: 611] */
+  gap: 10px; /* [cite: 613] */
+  background: #e7f3ff; /* [cite: 615] */
+  padding: 15px; /* [cite: 617] */
+  border-radius: 5px; /* [cite: 619] */
+  margin: 10px 0; /* [cite: 621] */
+}
+
+.spinner { /* [cite: 624] */
+  width: 20px; /* [cite: 626] */
+  height: 20px; /* [cite: 628] */
+  border: 2px solid #007bff; /* [cite: 632] */
+  border-top: 2px solid transparent; /* [cite: 633] */
+  border-radius: 50%;
+  animation: spin 1s linear infinite; /* [cite: 635] */
+}
+
+@keyframes spin { /* [cite: 638] */
+  0% {
+    transform: rotate(0deg); /* [cite: 642] */
+  }
+  100% {
+    transform: rotate(360deg); /* [cite: 649] */
+  }
+}
+
+.error-message { /* [cite: 654] */
+  background: #f8d7da; /* [cite: 656] */
+  color: #721c24; /* [cite: 658] */
+  padding: 15px; /* [cite: 660] */
+  border-radius: 5px; /* [cite: 662] */
+  margin: 10px 0; /* [cite: 664] */
+  border: 1px solid #f5c6cb; /* [cite: 666] */
+}
+
+.users-grid { /* [cite: 672] */
+  display: grid; /* [cite: 673] */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* [cite: 674] */
+  gap: 10px; /* [cite: 675] */
+  margin: 15px 0; /* [cite: 677] */
+}
+
+.user-card { /* [cite: 680] */
+  background: white; /* [cite: 682] */
+  padding: 15px; /* [cite: 684] */
+  border-radius: 8px; /* [cite: 686] */
+  border: 2px solid #dee2e6; /* [cite: 687] */
+  cursor: pointer; /* [cite: 688] */
+  transition: all 0.3s ease; /* [cite: 690] */
+}
+
+.user-card:hover { /* [cite: 693] */
+  border-color: #007bff; /* [cite: 695] */
+  transform: translateY(-2px); /* [cite: 697] */
+}
+
+.user-card.active { /* [cite: 700] */
+  border-color: #28a745; /* [cite: 702] */
+  background: #f0fff4; /* [cite: 704] */
+}
+
+.user-detail-section { /* [cite: 707] */
+  margin-top: 20px; /* [cite: 709] */
+  padding: 20px; /* [cite: 711] */
+  background: white; /* [cite: 713] */
+  border-radius: 8px; /* [cite: 715] */
+  border: 1px solid #dee2e6; /* [cite: 716] */
+}
+
+.user-selector { /* [cite: 719] */
+  margin-bottom: 15px; /* [cite: 720] */
+}
+
+.user-detail-card { /* [cite: 723] */
+  background: #f8f9fa; /* [cite: 725] */
+  padding: 15px; /* [cite: 726] */
+  border-radius: 5px; /* [cite: 727] */
+  border-left: 4px solid #28a745; /* [cite: 731] */
+}
+
+/* Dependencies Demo Styles */ /* [cite: 732] */
+.dependencies-demo {
+  background: #f8f9fa; /* [cite: 735] */
+  padding: 20px; /* [cite: 736] */
+  border-radius: 10px; /* [cite: 737] */
+  border-left: 4px solid #ffc107; /* [cite: 741] */
+}
+
+.controls { /* [cite: 742] */
+  display: grid; /* [cite: 744] */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* [cite: 745] */
+  gap: 15px; /* [cite: 746] */
+  margin: 20px 0; /* [cite: 750] */
+  padding: 20px; /* [cite: 751] */
+  background: white; /* [cite: 753] */
+  border-radius: 8px; /* [cite: 754] */
+  border: 1px solid #dee2e6; /* [cite: 755] */
+}
+
+.control-group { /* [cite: 758] */
+  display: flex; /* [cite: 763] */
+  flex-direction: column; /* [cite: 764] */
+  gap: 5px; /* [cite: 765] */
+}
+
+.text-input { /* [cite: 767] */
+  padding: 8px 12px; /* [cite: 769] */
+  border: 2px solid #e9ecef; /* [cite: 771] */
+  border-radius: 5px; /* [cite: 773] */
+  font-size: 14px; /* [cite: 775] */
+}
+
+.text-input:focus { /* [cite: 778] */
+  outline: none; /* [cite: 780] */
+  border-color: #007bff; /* [cite: 782] */
+}
+
+.logs-container { /* [cite: 785] */
+  margin-top: 20px; /* [cite: 787] */
+}
+
+.logs { /* [cite: 790] */
+  max-height: 300px; /* [cite: 792, 793] */
+  overflow-y: auto; /* [cite: 795] */
+  background: #2d3748; /* [cite: 797] */
+  color: #e2e8f0; /* [cite: 799] */
+  padding: 15px; /* [cite: 801] */
+  border-radius: 5px; /* [cite: 803] */
+  font-family: 'Courier New', monospace; /* [cite: 805] */
+  font-size: 14px; /* [cite: 807] */
+}
+
+.log-entry { /* [cite: 810] */
+  padding: 5px 0; /* [cite: 812] */
+  border-bottom: 1px solid #4a5568; /* [cite: 813] */
+}
+
+.log-entry:last-child { /* [cite: 816] */
+  border-bottom: none; /* [cite: 818] */
+}
+
+.log-count { /* [cite: 824] */
+  text-align: right; /* [cite: 825] */
+  margin-top: 10px; /* [cite: 826] */
+  font-style: italic; /* [cite: 827] */
+  color: #6c757d; /* [cite: 829] */
+}
+
+/* Common Button Styles */ /* [cite: 832] */
+.btn {
+  padding: 10px 15px; /* [cite: 834] */
+  border: none; /* [cite: 836] */
+  border-radius: 5px; /* [cite: 837] */
+  cursor: pointer; /* [cite: 839] */
+  font-weight: bold; /* [cite: 841] */
+  transition: all 0.3s ease; /* [cite: 843] */
+}
+
+.btn-primary { /* [cite: 846] */
+  background: #007bff; /* [cite: 851] */
+  color: white; /* [cite: 852] */
+}
+
+.btn-secondary { /* [cite: 853] */
+  background: #6c757d; /* [cite: 855] */
+  color: white; /* [cite: 857] */
+}
+
+.btn-success { /* [cite: 860] */
+  background: #28a745; /* [cite: 865] */
+  color: white; /* [cite: 866] */
+}
+
+.btn:hover { /* [cite: 867] */
+  opacity: 0.9; /* [cite: 869] */
+  transform: translateY(-1px); /* [cite: 871] */
+}
+
+/* Responsive Design */ /* [cite: 874] */
+@media (max-width: 768px) { /* [cite: 875] */
+  .controls { /* [cite: 877] */
+    grid-template-columns: 1fr; /* [cite: 879] */
+  }
+  .users-grid { /* [cite: 884] */
+    grid-template-columns: 1fr; /* [cite: 886] */
+  }
+}
